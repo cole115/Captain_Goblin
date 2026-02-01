@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ce9bda9914a3b64aab325b64a26631a, type: 3}
+  m_Name: Player_Normal
+  m_EditorClassIdentifier: 
+  dataArray:
+  - Normal_Lv: 1
+    health: 5000
+    attack: 400
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 2
+    health: 5500
+    attack: 425
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 3
+    health: 6000
+    attack: 450
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 4
+    health: 6500
+    attack: 475
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 5
+    health: 7000
+    attack: 500
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 6
+    health: 7500
+    attack: 525
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 7
+    health: 8000
+    attack: 550
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 8
+    health: 8500
+    attack: 575
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15
+  - Normal_Lv: 9
+    health: 9000
+    attack: 600
+    skill1_damage: 150
+    skill2_damage: 130
+    skill1_cooltime: 8
+    skill2_cooltime: 15

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0a7eff30791d60b47bc412e4e82694b7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bossStat: {instanceID: 0}
+  - atkClip: {instanceID: 0}
+  - skillClip: {instanceID: 0}
+  - atkAudio: {instanceID: 0}
+  - hitEffect: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

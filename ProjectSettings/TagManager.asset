@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - FxTemporaire
+  - Base
+  - Ally
+  - FoodFillUI
+  - MoveLeftBtn
+  - MoveRightBtn
+  - AttackBtn
+  - SkillBtn_1
+  - SkillBtn_2
+  - MainCanvas
+  - Projectile_Ally
+  - HpBar
+  - PlayManager
+  - StageButtons
+  - Background
+  - BossHpBar
+  - StaminaBar
+  - Boss
+  - UnitSfxSource
+  - ImportantSfxSource
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - Enemy
+  - Ally
+  - 
+  - 
+  - Ally_Attack
+  - Enemy_Attack
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - ProgressBar
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3824201659
+    locked: 0
+  - name: Objects
+    uniqueID: 3066676657
+    locked: 0
+  - name: Enemy
+    uniqueID: 3170127949
+    locked: 0
+  - name: Ally
+    uniqueID: 2842709111
+    locked: 0
+  - name: Boss
+    uniqueID: 3197980063
+    locked: 0
+  - name: Player
+    uniqueID: 791866341
+    locked: 0
+  - name: Screens
+    uniqueID: 3109165241
+    locked: 0
+  - name: ProjectileEffect
+    uniqueID: 1721076489
+    locked: 0
+  - name: HitEffect
+    uniqueID: 1055626125
+    locked: 0
+  - name: ActionEffect
+    uniqueID: 3637028221
+    locked: 0
+  - name: UI
+    uniqueID: 261571755
+    locked: 0

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c821d7a9438ac3d41b86ad5d4e2bf982, type: 3}
+  m_Name: ally_07
+  m_EditorClassIdentifier: 
+  index: 6
+  unitID: ally_07
+  unitName: Werewolf
+  health: 2000
+  attack: 500
+  inc_Hp: 100
+  inc_Atk: 40
+  speed: 1.5
+  atkCool: 1.5
+  range: 1
+  cost: 450
+  smnCool: 11

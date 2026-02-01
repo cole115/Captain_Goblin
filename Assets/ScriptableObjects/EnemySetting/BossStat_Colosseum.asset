@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6fd227d84329824b863141c4c5cd145, type: 3}
+  m_Name: BossStat_Colosseum
+  m_EditorClassIdentifier: 
+  bossName: Champion_Boss
+  health: 20000
+  attack: 500
+  speed: 1.2
+  atkRange: 2
+  atkCool: 2
+  skillDmg: 200
+  skillCount: 8

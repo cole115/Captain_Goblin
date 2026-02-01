@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2119d6ac73b499a4ea99aab664979ac8, type: 3}
+  m_Name: Player_Archer
+  m_EditorClassIdentifier: 
+  dataArray:
+  - Archer_Lv: 10
+    health: 10000
+    attack: 550
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 5
+    stamina: 200
+    stamina_regen: 5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 11
+    health: 10500
+    attack: 580
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 10
+    stamina: 200
+    stamina_regen: 5.5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 12
+    health: 11000
+    attack: 610
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 15
+    stamina: 200
+    stamina_regen: 6
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 13
+    health: 11500
+    attack: 640
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 20
+    stamina: 200
+    stamina_regen: 6.5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 14
+    health: 12000
+    attack: 670
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 25
+    stamina: 200
+    stamina_regen: 7
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 15
+    health: 12500
+    attack: 700
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 30
+    stamina: 200
+    stamina_regen: 7.5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 16
+    health: 13000
+    attack: 730
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 35
+    stamina: 200
+    stamina_regen: 8
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 17
+    health: 13500
+    attack: 760
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 40
+    stamina: 200
+    stamina_regen: 8.5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 18
+    health: 14000
+    attack: 790
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 45
+    stamina: 200
+    stamina_regen: 9
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 19
+    health: 14500
+    attack: 820
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 50
+    stamina: 200
+    stamina_regen: 9.5
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50
+  - Archer_Lv: 20
+    health: 15000
+    attack: 850
+    skill1_damage: 200
+    skill2_damage: 120
+    critical: 55
+    stamina: 200
+    stamina_regen: 10
+    attack_stamCons: 10
+    skill1_stamCons: 25
+    skill2_stamCons: 50

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c821d7a9438ac3d41b86ad5d4e2bf982, type: 3}
+  m_Name: ally_04
+  m_EditorClassIdentifier: 
+  index: 3
+  unitID: ally_04
+  unitName: ElfArcher
+  health: 1000
+  attack: 300
+  inc_Hp: 50
+  inc_Atk: 30
+  speed: 1.2
+  atkCool: 1.8
+  range: 7
+  cost: 200
+  smnCool: 7

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e64899da5fce5647a2b23b1f29138fd, type: 3}
+  m_Name: Player_Magician
+  m_EditorClassIdentifier: 
+  dataArray:
+  - Magician_Lv: 10
+    health: 10000
+    attack: 550
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 20
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 11
+    health: 10500
+    attack: 570
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 23
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 12
+    health: 11000
+    attack: 590
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 26
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 13
+    health: 11500
+    attack: 610
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 29
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 14
+    health: 12000
+    attack: 630
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 32
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 15
+    health: 12500
+    attack: 650
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 35
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 16
+    health: 13000
+    attack: 670
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 38
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 17
+    health: 13500
+    attack: 690
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 41
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 18
+    health: 14000
+    attack: 710
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 44
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 19
+    health: 14500
+    attack: 730
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 47
+    skill1_cooltime: 10
+    skill2_cooltime: 15
+  - Magician_Lv: 20
+    health: 15000
+    attack: 750
+    skill1_damage: 150
+    skill2_damage: 200
+    skill_coolReduction: 50
+    skill1_cooltime: 10
+    skill2_cooltime: 15

@@ -1,0 +1,10 @@
+﻿index,unitID,unitName,health,attack,inc_Hp,inc_Atk,speed,atkCool,range,cost,smnCool
+0,ally_01,NormalGoblin,800,200,50,20,1,2,1,25,2
+1,ally_02,ShamanGoblin,500,150,50,20,0.9,4,6,75,4
+2,ally_03,OrcWarrior,2000,50,200,10,0.8,2,1,150,5
+3,ally_04,ElfArcher,1000,300,50,30,1.2,1.8,7,200,7
+4,ally_05,Lizardman,1500,300,100,20,2,1.2,1.5,250,8
+5,ally_06,Minotauros,4000,250,300,20,0.8,3,1.5,400,10
+6,ally_07,Werewolf,2000,500,100,40,1.5,1.5,1,450,11
+7,ally_08,Demon,5000,800,200,50,1,2,1,600,13
+8,ally_09,Manticore,3000,600,100,50,0.8,5,2,650,14

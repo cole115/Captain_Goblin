@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2752060235829242459
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7847974225704215712}
+  - component: {fileID: 8456061682289548558}
+  - component: {fileID: 7149290460427958633}
+  m_Layer: 5
+  m_Name: EnemySpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7847974225704215712
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2752060235829242459}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.969697, y: 0.969697, z: 0.969697}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 5.25, y: -5.15}
+  m_SizeDelta: {x: 180, y: 150}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8456061682289548558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2752060235829242459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04de5471fa55bd4f8891ab21d32c063, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyPatternData: {fileID: 11400000, guid: 67fa301e28d34614da56c9bd5cd0d40e, type: 2}
+  unitArray:
+  - {fileID: 2696122154264253571, guid: 18c255666eec4bd43ba246b9db9f3d90, type: 3}
+  - {fileID: 2696122154264253571, guid: 37ea735a0fa194d48b9b115ae2693c30, type: 3}
+  - {fileID: 2696122154264253571, guid: 2f6f246070288f04cb4a90588edfddcd, type: 3}
+  - {fileID: 2696122154264253571, guid: 957157fb51e6135439aa10f8a445a9de, type: 3}
+  - {fileID: 2696122154264253571, guid: d4f3ec5cdfe5fa94899c4c7e4e3c4640, type: 3}
+  - {fileID: 2696122154264253571, guid: 5b9f0cfb45e0e5941a671abe0b98c892, type: 3}
+  - {fileID: 2696122154264253571, guid: 6442431c9ab0f74458cc392e7353128d, type: 3}
+  - {fileID: 2696122154264253571, guid: 05d1b35a231cd9043a67f21f05a48bd4, type: 3}
+  - {fileID: 2696122154264253571, guid: 07de7d070ec20b943a0eda82390b6215, type: 3}
+  - {fileID: 2696122154264253571, guid: 3648ebbfe30f2f243a10ed26f243feb4, type: 3}
+  - {fileID: 2696122154264253571, guid: 85e74dc29fb926b4d84d02dbca004994, type: 3}
+  - {fileID: 2696122154264253571, guid: d4e9fc8586053f040a83a19f2b0dc1f5, type: 3}
+  - {fileID: 2696122154264253571, guid: 1e47c719f72f3f743913f3c12d8949ec, type: 3}
+  - {fileID: 2696122154264253571, guid: f1f0ee5d7326ef24b8b97d2ce1a19bdf, type: 3}
+  - {fileID: 2696122154264253571, guid: 3b11dd6aa1eace74c9734345668af5ae, type: 3}
+  - {fileID: 2696122154264253571, guid: a6404a0740db95846a7102d40567cc32, type: 3}
+  spawnPoint:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!222 &7149290460427958633
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2752060235829242459}
+  m_CullTransparentMesh: 1

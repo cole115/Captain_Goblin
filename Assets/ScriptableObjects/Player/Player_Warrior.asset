@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff57dd436198bf41908bc35bc37928d, type: 3}
+  m_Name: Player_Warrior
+  m_EditorClassIdentifier: 
+  dataArray:
+  - Warrior_Lv: 10
+    health: 10000
+    attack: 550
+    skill1_damage: 150
+    skill2_damage: 110
+    lifeSteal: 10
+    skill1_consHp: 400
+    skill2_consHp: 500
+  - Warrior_Lv: 11
+    health: 11000
+    attack: 560
+    skill1_damage: 165
+    skill2_damage: 121
+    lifeSteal: 12
+    skill1_consHp: 430
+    skill2_consHp: 530
+  - Warrior_Lv: 12
+    health: 12000
+    attack: 570
+    skill1_damage: 181
+    skill2_damage: 133
+    lifeSteal: 14
+    skill1_consHp: 460
+    skill2_consHp: 560
+  - Warrior_Lv: 13
+    health: 13000
+    attack: 580
+    skill1_damage: 200
+    skill2_damage: 146
+    lifeSteal: 16
+    skill1_consHp: 490
+    skill2_consHp: 590
+  - Warrior_Lv: 14
+    health: 14000
+    attack: 590
+    skill1_damage: 220
+    skill2_damage: 160
+    lifeSteal: 18
+    skill1_consHp: 520
+    skill2_consHp: 620
+  - Warrior_Lv: 15
+    health: 15000
+    attack: 600
+    skill1_damage: 241
+    skill2_damage: 176
+    lifeSteal: 20
+    skill1_consHp: 550
+    skill2_consHp: 650
+  - Warrior_Lv: 16
+    health: 16000
+    attack: 610
+    skill1_damage: 266
+    skill2_damage: 193
+    lifeSteal: 22
+    skill1_consHp: 580
+    skill2_consHp: 680
+  - Warrior_Lv: 17
+    health: 17000
+    attack: 620
+    skill1_damage: 293
+    skill2_damage: 212
+    lifeSteal: 24
+    skill1_consHp: 610
+    skill2_consHp: 710
+  - Warrior_Lv: 18
+    health: 18000
+    attack: 630
+    skill1_damage: 322
+    skill2_damage: 233
+    lifeSteal: 26
+    skill1_consHp: 640
+    skill2_consHp: 740
+  - Warrior_Lv: 19
+    health: 19000
+    attack: 640
+    skill1_damage: 356
+    skill2_damage: 256
+    lifeSteal: 28
+    skill1_consHp: 670
+    skill2_consHp: 770
+  - Warrior_Lv: 20
+    health: 20000
+    attack: 650
+    skill1_damage: 391
+    skill2_damage: 281
+    lifeSteal: 30
+    skill1_consHp: 700
+    skill2_consHp: 800

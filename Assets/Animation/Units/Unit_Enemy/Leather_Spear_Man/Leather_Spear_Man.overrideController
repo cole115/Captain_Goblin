@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Leather_Spear_Man
+  m_Controller: {fileID: 9100000, guid: 16233c0807d079f4aacf59724da96576, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 14f160f1ff0f9064c868f2a75a92bdec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 08ac0f28334abec4eb6ae40af4ef30d8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fa0c07c5bdb9d99449334c5e1c5b3b08, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 35bf9806451bb754b88140eaf61e50fb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: aeef1f423537db3449bec4ac5c9ad5af, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 711aa2ce1d96edc4fa6bb55fe660613a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 70d429c53a2de7649a1070750b3a399b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f29aa31a1fc386f438c99a61a105140c, type: 2}

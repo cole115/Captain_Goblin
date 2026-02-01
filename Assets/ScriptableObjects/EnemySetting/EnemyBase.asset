@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bbde762b5f07574082bb84a42d4e729, type: 3}
+  m_Name: EnemyBase
+  m_EditorClassIdentifier: 
+  dataArray:
+  - Hp: 10000
+  - Hp: 11000
+  - Hp: 12000
+  - Hp: 13000
+  - Hp: 20000
+  - Hp: 15000
+  - Hp: 17000
+  - Hp: 19000
+  - Hp: 21000
+  - Hp: 25000
+  - Hp: 23000
+  - Hp: 25000
+  - Hp: 27000
+  - Hp: 29000
+  - Hp: 35000
+  - Hp: 30000
+  - Hp: 33000
+  - Hp: 36000
+  - Hp: 39000
+  - Hp: 45000

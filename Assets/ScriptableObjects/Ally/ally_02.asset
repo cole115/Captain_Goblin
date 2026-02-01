@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c821d7a9438ac3d41b86ad5d4e2bf982, type: 3}
+  m_Name: ally_02
+  m_EditorClassIdentifier: 
+  index: 1
+  unitID: ally_02
+  unitName: ShamanGoblin
+  health: 500
+  attack: 150
+  inc_Hp: 50
+  inc_Atk: 20
+  speed: 0.9
+  atkCool: 4
+  range: 6
+  cost: 75
+  smnCool: 4

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17942654ec7077140886ae340382f4ce, type: 3}
+  m_Name: StageReward
+  m_EditorClassIdentifier: 
+  dataArray:
+  - clearReward: 1000
+    unitReward: 5
+  - clearReward: 2000
+    unitReward: 5
+  - clearReward: 3000
+    unitReward: 5
+  - clearReward: 4000
+    unitReward: 5
+  - clearReward: 5000
+    unitReward: 5
+  - clearReward: 8000
+    unitReward: 15
+  - clearReward: 10000
+    unitReward: 15
+  - clearReward: 12000
+    unitReward: 15
+  - clearReward: 14000
+    unitReward: 15
+  - clearReward: 16000
+    unitReward: 15
+  - clearReward: 20000
+    unitReward: 40
+  - clearReward: 23000
+    unitReward: 40
+  - clearReward: 26000
+    unitReward: 40
+  - clearReward: 29000
+    unitReward: 40
+  - clearReward: 32000
+    unitReward: 40
+  - clearReward: 35000
+    unitReward: 80
+  - clearReward: 39000
+    unitReward: 80
+  - clearReward: 43000
+    unitReward: 80
+  - clearReward: 47000
+    unitReward: 80
+  - clearReward: 50000
+    unitReward: 80

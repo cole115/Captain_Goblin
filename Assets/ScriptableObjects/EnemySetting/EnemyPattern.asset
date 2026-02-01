@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 724491780f405ec4281fe1aacd471631, type: 3}
+  m_Name: EnemyPattern
+  m_EditorClassIdentifier: 
+  dataArray:
+  - pattern: 101
+    unitIndex: 0
+    unitName: Bat_Man
+    quantity: 4
+  - pattern: 101
+    unitIndex: 1
+    unitName: Javelin_Man
+    quantity: 2
+  - pattern: 102
+    unitIndex: 0
+    unitName: Bat_Man
+    quantity: 3
+  - pattern: 102
+    unitIndex: 1
+    unitName: Javelin_Man
+    quantity: 3
+  - pattern: 103
+    unitIndex: 0
+    unitName: Bat_Man
+    quantity: 2
+  - pattern: 103
+    unitIndex: 1
+    unitName: Javelin_Man
+    quantity: 3
+  - pattern: 103
+    unitIndex: 2
+    unitName: Gladiator
+    quantity: 1
+  - pattern: 104
+    unitIndex: 0
+    unitName: Bat_Man
+    quantity: 1
+  - pattern: 104
+    unitIndex: 1
+    unitName: Javelin_Man
+    quantity: 2
+  - pattern: 104
+    unitIndex: 2
+    unitName: Gladiator
+    quantity: 2
+  - pattern: 201
+    unitIndex: 3
+    unitName: Hound
+    quantity: 5
+  - pattern: 202
+    unitIndex: 3
+    unitName: Hound
+    quantity: 3
+  - pattern: 202
+    unitIndex: 4
+    unitName: Tracking_Hunter
+    quantity: 2
+  - pattern: 203
+    unitIndex: 3
+    unitName: Hound
+    quantity: 3
+  - pattern: 203
+    unitIndex: 4
+    unitName: Tracking_Hunter
+    quantity: 1
+  - pattern: 203
+    unitIndex: 5
+    unitName: Tracking_Crossbow
+    quantity: 2
+  - pattern: 204
+    unitIndex: 3
+    unitName: Hound
+    quantity: 3
+  - pattern: 204
+    unitIndex: 4
+    unitName: Tracking_Hunter
+    quantity: 3
+  - pattern: 204
+    unitIndex: 5
+    unitName: Tracking_Crossbow
+    quantity: 2
+  - pattern: 301
+    unitIndex: 6
+    unitName: Leather_Sword_Man
+    quantity: 3
+  - pattern: 301
+    unitIndex: 8
+    unitName: Leather_Musket
+    quantity: 3
+  - pattern: 302
+    unitIndex: 8
+    unitName: Leather_Musket
+    quantity: 2
+  - pattern: 302
+    unitIndex: 9
+    unitName: Leather_Phalanx
+    quantity: 2
+  - pattern: 302
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 303
+    unitIndex: 6
+    unitName: Leather_Sword_Man
+    quantity: 2
+  - pattern: 303
+    unitIndex: 9
+    unitName: Leather_Phalanx
+    quantity: 3
+  - pattern: 303
+    unitIndex: 10
+    unitName: Priest
+    quantity: 2
+  - pattern: 304
+    unitIndex: 7
+    unitName: Leather_Spear_Man
+    quantity: 3
+  - pattern: 304
+    unitIndex: 8
+    unitName: Leather_Musket
+    quantity: 2
+  - pattern: 304
+    unitIndex: 9
+    unitName: Leather_Phalanx
+    quantity: 2
+  - pattern: 305
+    unitIndex: 6
+    unitName: Leather_Sword_Man
+    quantity: 2
+  - pattern: 305
+    unitIndex: 7
+    unitName: Leather_Spear_Man
+    quantity: 2
+  - pattern: 305
+    unitIndex: 8
+    unitName: Leather_Musket
+    quantity: 2
+  - pattern: 305
+    unitIndex: 9
+    unitName: Leather_Phalanx
+    quantity: 1
+  - pattern: 305
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 401
+    unitIndex: 11
+    unitName: Metal_Sword_Man
+    quantity: 3
+  - pattern: 401
+    unitIndex: 13
+    unitName: Metal_Musket
+    quantity: 3
+  - pattern: 402
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 402
+    unitIndex: 13
+    unitName: Metal_Musket
+    quantity: 2
+  - pattern: 402
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 2
+  - pattern: 403
+    unitIndex: 10
+    unitName: Priest
+    quantity: 2
+  - pattern: 403
+    unitIndex: 11
+    unitName: Metal_Sword_Man
+    quantity: 2
+  - pattern: 403
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 3
+  - pattern: 404
+    unitIndex: 12
+    unitName: Metal_Spear_Man
+    quantity: 3
+  - pattern: 404
+    unitIndex: 13
+    unitName: Metal_Musket
+    quantity: 2
+  - pattern: 404
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 2
+  - pattern: 405
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 405
+    unitIndex: 11
+    unitName: Metal_Sword_Man
+    quantity: 2
+  - pattern: 405
+    unitIndex: 12
+    unitName: Metal_Spear_Man
+    quantity: 2
+  - pattern: 405
+    unitIndex: 13
+    unitName: Metal_Musket
+    quantity: 2
+  - pattern: 405
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 1
+  - pattern: 406
+    unitIndex: 12
+    unitName: Metal_Spear_Man
+    quantity: 2
+  - pattern: 406
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 2
+  - pattern: 406
+    unitIndex: 15
+    unitName: Wizard
+    quantity: 2
+  - pattern: 407
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 407
+    unitIndex: 12
+    unitName: Metal_Spear_Man
+    quantity: 2
+  - pattern: 407
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 3
+  - pattern: 407
+    unitIndex: 15
+    unitName: Wizard
+    quantity: 2
+  - pattern: 408
+    unitIndex: 10
+    unitName: Priest
+    quantity: 1
+  - pattern: 408
+    unitIndex: 11
+    unitName: Metal_Sword_Man
+    quantity: 2
+  - pattern: 408
+    unitIndex: 12
+    unitName: Metal_Spear_Man
+    quantity: 2
+  - pattern: 408
+    unitIndex: 13
+    unitName: Metal_Musket
+    quantity: 2
+  - pattern: 408
+    unitIndex: 14
+    unitName: Metal_Phalanx
+    quantity: 3
+  - pattern: 408
+    unitIndex: 15
+    unitName: Wizard
+    quantity: 2

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Manticore
+  m_Controller: {fileID: 9100000, guid: 16233c0807d079f4aacf59724da96576, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 14f160f1ff0f9064c868f2a75a92bdec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 723ffdba30d2e4744b2ecc6e4cf49855, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fa0c07c5bdb9d99449334c5e1c5b3b08, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 130e5acce7a5cc4468dc81c97ad432e8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: aeef1f423537db3449bec4ac5c9ad5af, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dc60f8b6a5856ac41af7d49000bb2077, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 70d429c53a2de7649a1070750b3a399b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9e35bbed9581873408a9cf8c14f67234, type: 2}
