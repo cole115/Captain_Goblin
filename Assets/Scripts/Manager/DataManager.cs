@@ -47,9 +47,6 @@ public class DataBuilder
         data = new SaveData();
     }
 
-
-    //SaveData data = new();
-
     public DataBuilder SetStgClear(int stg) { data.stgClear = stg; return this; }
     public DataBuilder SetUnitUnlock(int units) { data.unitUnlock = units; return this; }
     public DataBuilder SetStoryUnlock(int stry) { data.storyUnlock = stry; return this; }
@@ -62,7 +59,6 @@ public class DataBuilder
     public DataBuilder SetBgmVol(float bgm) { data.bgmVolume = bgm; return this; }
     public DataBuilder SetSfxVol(float sfx) { data.sfxVolume = sfx; return this; }
 
-    //public SaveData Build() => data;
 
     public SaveData Build()
     {

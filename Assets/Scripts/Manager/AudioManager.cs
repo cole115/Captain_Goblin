@@ -73,23 +73,9 @@ public class AudioManager : MonoBehaviour
 
 
 
-
+    // 유닛 효과음 재생
     public void PlayUnitSfx(AttackType typeName, AudioClip clip)
     {
-        //// 확률 재생
-        //if(Random.value > soundPlayProbability)
-        //{
-        //    return;
-        //}
-
-        //// 전체 제한 체크
-        //if(activeUnitSfxSources.Count >= maxGlobalSfx)
-        //{
-        //    Debug.Log("Global Sfx limit reached.");
-        //    return;
-
-        //}
-
         // 키가 없으면 새로운 큐 생성
         if (!groupSfxQueues.ContainsKey(typeName))
         {

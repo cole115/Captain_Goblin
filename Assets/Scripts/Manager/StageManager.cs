@@ -39,7 +39,7 @@ public class StageManager : MonoBehaviour
         return clearStage / 5 + 1;
     }
 
-
+    // 씬 이동. 로딩 중에는 로딩 씬을 보여줌.
     public void  MoveScene(string nextScene, bool load)
     {
         StartCoroutine(LoadScene(nextScene));
@@ -48,9 +48,6 @@ public class StageManager : MonoBehaviour
             SceneManager.LoadScene("LoadingScene", LoadSceneMode.Single);
         }
     }
-
-
-
 
 
     IEnumerator LoadScene(string scene)
